@@ -7,6 +7,7 @@ This repository holds no source code. It is the place to tell the developer what
 - **Download and updates:** [LSPosed module repository releases](https://github.com/Xposed-Modules-Repo/io.github.yishisanren.panes/releases)
 - **Report a bug:** [open a bug report](https://github.com/yishisanren/panes-feedback/issues/new?template=bug_report.yml)
 - **Suggest a feature:** [open a feature request](https://github.com/yishisanren/panes-feedback/issues/new?template=feature_request.yml)
+- **Chat:** [Telegram group](https://t.me/panes_chat) for questions and discussion; [Telegram channel](https://t.me/panes_updates) for new versions
 
 ## Before you report a bug
 
